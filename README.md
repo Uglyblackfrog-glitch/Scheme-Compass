@@ -110,7 +110,7 @@ The catalogue contains selected statewide and national programmes. Each record i
 
 | Team member | Roll number | Role and workstream |
 | --- | --- | --- |
-| **Vedansh Singh Thakur** | `125103021` | **Team Leader**. Project coordination, system architecture, FastAPI integration, and the RAG pipeline covering embeddings, vector retrieval, and local model integration. |
-| **Akshat Meena** | `125103023` | **Frontend and Localization**. Responsive page layouts, catalogue search and filters, profile interface, and Marathi, Hindi, and English navigation and content presentation. |
+| **Vedansh Singh Thakur** | `125103021` | **Team Leader**. Responsive page layouts, catalogue search and filters, profile interface, and Marathi, Hindi, and English navigation and content presentation. |
+| **Akshat Meena** | `125103023` | **Frontend and Localization**.Project coordination, system architecture, FastAPI integration, and the RAG pipeline covering embeddings, vector retrieval, and local model integration.|
 | **Aditya Rana** | `125103024` | **Scheme Data and Quality Assurance**. Official-source review, catalogue and eligibility criteria maintenance, verification of recommendations and citations, and end-to-end testing. |
 
