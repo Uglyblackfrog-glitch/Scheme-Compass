@@ -1,0 +1,12 @@
+﻿.runtime/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3*
+*.log
+*.part
+*.gguf
+.env
+.DS_Store
+Thumbs.db
