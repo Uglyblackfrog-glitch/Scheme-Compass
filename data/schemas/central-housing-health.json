@@ -1,0 +1,190 @@
+[
+  {
+    "id": "pmay-urban",
+    "category": "housing",
+    "source": "https://pmay-urban.gov.in/uploads/guidelines/Operational-Guidelines-of-PMAY-U-2.pdf",
+    "aliases": [
+      "pmay urban",
+      "pmay u",
+      "आवास योजना शहरी",
+      "आवास योजना नागरी"
+    ],
+    "profile": {},
+    "application": "https://pmay-urban.gov.in/",
+    "checked": "2026-11-28",
+    "text": {
+      "en": {
+        "name": "Pradhan Mantri Awas Yojana Urban 2.0",
+        "summary": "Central housing support for eligible households in urban areas.",
+        "benefit": "Eligible households can seek assistance with housing under one of the scheme’s applicable components.",
+        "criteria": [
+          "My family meets the urban and income rules.",
+          "My family does not own a permanent house anywhere in India and meets the previous-benefit rules."
+        ],
+        "apply": "Apply through the PMAY Urban portal or ask your municipal body about residence, income and housing documents."
+      },
+      "hi": {
+        "name": "प्रधानमंत्री आवास योजना शहरी 2.0",
+        "summary": "शहरी क्षेत्रों में पात्र परिवारों के लिए केंद्रीय आवास सहायता।",
+        "benefit": "योजना के लागू घटक के तहत पात्र परिवार आवास सहायता ले सकते हैं।",
+        "criteria": [
+          "मेरा परिवार शहरी और आय की शर्तें पूरी करता है।",
+          "परिवार के नाम भारत में पक्का घर नहीं है और पूर्व लाभ की शर्तें पूरी हैं।"
+        ],
+        "apply": "पीएमएवाई शहरी पोर्टल या नगर निकाय से निवास, आय और आवास दस्तावेज पूछें।"
+      },
+      "mr": {
+        "name": "प्रधानमंत्री आवास योजना नागरी 2.0",
+        "summary": "शहरी भागातील पात्र कुटुंबांसाठी केंद्रीय घरकुल मदत.",
+        "benefit": "पात्र कुटुंबांना योजनेच्या लागू घटकांतर्गत घरासाठी मदत मिळू शकते.",
+        "criteria": [
+          "माझे कुटुंब शहरी व उत्पन्न निकष पूर्ण करते.",
+          "कुटुंबाकडे भारतात पक्के घर नाही व पूर्वलाभाच्या अटी पूर्ण आहेत."
+        ],
+        "apply": "पीएमएवाय नागरी पोर्टल किंवा नगरपालिकेकडे रहिवास, उत्पन्न व घराच्या कागदपत्रांची माहिती घ्या."
+      }
+    },
+    "scope": "central"
+  },
+  {
+    "id": "vay-vandana",
+    "category": "health",
+    "source": "https://nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf",
+    "aliases": [
+      "vay vandana",
+      "ayushman 70",
+      "वय वंदना"
+    ],
+    "profile": {
+      "min_age": 70
+    },
+    "application": "https://beneficiary.nha.gov.in/",
+    "checked": "2026-11-28",
+    "text": {
+      "en": {
+        "name": "Ayushman Vay Vandana Card",
+        "summary": "PM-JAY hospital coverage pathway for seniors aged 70 and above.",
+        "benefit": "Eligible seniors can access covered hospital treatment under the ₹5 lakh PM-JAY provision described in the official FAQ.",
+        "criteria": [
+          "I am 70 or older.",
+          "I can complete the official identity and enrolment process."
+        ],
+        "apply": "Use the official Ayushman beneficiary portal or ask a participating hospital about enrolment."
+      },
+      "hi": {
+        "name": "आयुष्मान वय वंदना कार्ड",
+        "summary": "70 वर्ष और उससे अधिक आयु के वरिष्ठ नागरिकों के लिए पीएम-जय अस्पताल सुविधा।",
+        "benefit": "आधिकारिक जानकारी के अनुसार पात्र वरिष्ठों को पीएम-जय के ₹5 लाख प्रावधान के तहत उपचार मिलता है।",
+        "criteria": [
+          "मेरी आयु 70 वर्ष या अधिक है।",
+          "मैं पहचान और नामांकन की प्रक्रिया पूरी कर सकता हूँ।"
+        ],
+        "apply": "आयुष्मान लाभार्थी पोर्टल या सूचीबद्ध अस्पताल में नामांकन पूछें।"
+      },
+      "mr": {
+        "name": "आयुष्मान वय वंदना कार्ड",
+        "summary": "70 वर्षांवरील ज्येष्ठांसाठी पीएम-जय रुग्णालयीन संरक्षणाचा मार्ग.",
+        "benefit": "अधिकृत माहितीनुसार पात्र ज्येष्ठांना पीएम-जयच्या ₹5 लाख तरतुदीत समाविष्ट उपचार मिळू शकतात.",
+        "criteria": [
+          "माझे वय 70 वर्षे किंवा अधिक आहे.",
+          "मी अधिकृत ओळख व नोंदणी प्रक्रिया पूर्ण करू शकतो."
+        ],
+        "apply": "आयुष्मान लाभार्थी पोर्टल किंवा सूचीबद्ध रुग्णालयात नोंदणीची माहिती घ्या."
+      }
+    },
+    "scope": "central"
+  },
+  {
+    "id": "pm-suryaghar",
+    "category": "energy",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290402&lang=1&reg=3",
+    "aliases": [
+      "surya ghar",
+      "suryaghar",
+      "सूर्य घर"
+    ],
+    "profile": {},
+    "application": "https://www.pmsuryaghar.gov.in/",
+    "checked": "2026-11-28",
+    "text": {
+      "en": {
+        "name": "PM Surya Ghar Muft Bijli Yojana",
+        "summary": "Central support for residential grid-connected rooftop solar.",
+        "benefit": "Eligible households can seek a rooftop solar subsidy through the national portal.",
+        "criteria": [
+          "I have a residential grid-connected electricity connection.",
+          "The installation can meet portal and distribution-company rules."
+        ],
+        "apply": "Register with your electricity details on the official portal and follow the vendor and inspection steps."
+      },
+      "hi": {
+        "name": "पीएम सूर्य घर मुफ्त बिजली योजना",
+        "summary": "घरेलू ग्रिड से जुड़े रूफटॉप सौर संयंत्र के लिए केंद्रीय सहायता।",
+        "benefit": "पात्र परिवार राष्ट्रीय पोर्टल से रूफटॉप सौर सब्सिडी ले सकते हैं।",
+        "criteria": [
+          "मेरे पास घरेलू ग्रिड बिजली कनेक्शन है।",
+          "स्थापना पोर्टल और वितरण कंपनी के नियम पूरी करती है।"
+        ],
+        "apply": "बिजली विवरण से पोर्टल पर पंजीकरण करें और विक्रेता व निरीक्षण प्रक्रिया पूरी करें।"
+      },
+      "mr": {
+        "name": "पीएम सूर्य घर मोफत वीज योजना",
+        "summary": "घराच्या छतावरील वीजजाळ्याशी जोडलेल्या सौर यंत्रणेसाठी केंद्रीय मदत.",
+        "benefit": "पात्र कुटुंबे राष्ट्रीय पोर्टलवर छतावरील सौर अनुदानासाठी अर्ज करू शकतात.",
+        "criteria": [
+          "माझ्याकडे घरगुती वीजजोडणी आहे.",
+          "स्थापना पोर्टल व वितरण कंपनीच्या नियमांत बसते."
+        ],
+        "apply": "वीज तपशील वापरून पोर्टलवर नोंदणी करा व विक्रेता आणि तपासणीची प्रक्रिया पूर्ण करा."
+      }
+    },
+    "scope": "central"
+  },
+  {
+    "id": "nmmss",
+    "category": "education",
+    "source": "https://dsel.education.gov.in/sites/default/files/update/Press%20Release%20NMMSS%2026-10-2022.pdf",
+    "aliases": [
+      "nmmss",
+      "nmms",
+      "means cum merit",
+      "एनएमएमएस"
+    ],
+    "profile": {},
+    "application": "https://scholarships.gov.in/",
+    "checked": "2026-11-28",
+    "text": {
+      "en": {
+        "name": "National Means-cum-Merit Scholarship",
+        "summary": "Support for selected school students continuing past Class VIII.",
+        "benefit": "The cited ministry guidance lists ₹12,000 per year for selected students, subject to renewal rules.",
+        "criteria": [
+          "I meet the current Class VIII selection, school type and marks requirements.",
+          "My parental income meets the current cycle’s threshold."
+        ],
+        "apply": "Check the Maharashtra selection-test notice or National Scholarship Portal for the current cycle."
+      },
+      "hi": {
+        "name": "राष्ट्रीय साधन-सह-मेधा छात्रवृत्ति",
+        "summary": "आठवीं के बाद पढ़ाई जारी रखने वाले चयनित छात्रों के लिए सहायता।",
+        "benefit": "मंत्रालय के उद्धृत निर्देशों में नवीनीकरण की शर्तों सहित ₹12,000 प्रति वर्ष हैं।",
+        "criteria": [
+          "मैं वर्तमान आठवीं की चयन, स्कूल और अंक की शर्तें पूरी करता हूँ।",
+          "मेरे माता-पिता की आय वर्तमान सीमा में है।"
+        ],
+        "apply": "वर्तमान सत्र के लिए महाराष्ट्र चयन परीक्षा सूचना या राष्ट्रीय छात्रवृत्ति पोर्टल देखें।"
+      },
+      "mr": {
+        "name": "राष्ट्रीय आर्थिक दुर्बल घटक शिष्यवृत्ती",
+        "summary": "आठवीनंतर शिक्षण चालू ठेवणाऱ्या निवडक विद्यार्थ्यांसाठी मदत.",
+        "benefit": "संदर्भित मंत्रालयीन सूचनेनुसार नूतनीकरणाच्या अटींसह वर्षाला ₹12,000 मदत आहे.",
+        "criteria": [
+          "मी चालू आठवीची निवड, शाळेचा प्रकार आणि गुणांच्या अटी पूर्ण करतो.",
+          "माझ्या पालकांचे उत्पन्न चालू मर्यादेत आहे."
+        ],
+        "apply": "चालू सत्रासाठी महाराष्ट्र निवड परीक्षा सूचना किंवा राष्ट्रीय शिष्यवृत्ती पोर्टल पहा."
+      }
+    },
+    "scope": "central"
+  }
+]
